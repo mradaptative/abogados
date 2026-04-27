@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saúl Salinas y Asociados | Abogados en Puebla</title>
+    <meta name="description" content="Firma legal en Puebla. Defensa estratégica, civil, penal y familiar con absoluta transparencia y compromiso.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <nav class="bg-slate-900 text-white fixed w-full z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 font-serif text-2xl tracking-wide font-bold">
+                    SAÚL SALINAS <span class="text-amber-500 text-sm block font-sans tracking-widest uppercase mt-1">& Asociados</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="hover:text-amber-500 transition">Inicio</a>
+                    <a href="#filosofia" class="hover:text-amber-500 transition">El Despacho</a>
+                    <a href="#servicios" class="hover:text-amber-500 transition">Áreas de Práctica</a>
+                    <a href="#contacto" class="bg-amber-600 hover:bg-amber-700 text-white px-5 py-2 rounded-md transition font-semibold">Consulta Gratuita</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="pt-32 pb-20 md:pt-48 md:pb-32 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-6 leading-tight">
+                Defensa legal sólida y estratégica <br><span class="text-amber-500">en Puebla.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto">
+                Protegemos tu patrimonio, tu libertad y la tranquilidad de tu familia con un equipo de abogados comprometidos con la verdad y la justicia.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#contacto" class="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 rounded-md font-semibold text-lg transition shadow-lg">
+                    Hablar con un Abogado
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="filosofia" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex items-center gap-12">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-3xl font-serif font-bold text-slate-900 mb-6">Nuestra Filosofía: Justicia y Transparencia</h2>
+                    <p class="text-slate-600 mb-4 leading-relaxed">
+                        En <strong>Saúl Salinas y Asociados</strong>, entendemos que enfrentar un proceso legal genera incertidumbre. Por ello, nuestra misión no es solo ganar casos, sino acompañar a nuestros clientes en cada paso del camino con claridad absoluta.
+                    </p>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        Con sede en la ciudad de Puebla, hemos construido una reputación basada en la ética profesional, la atención personalizada y una estrategia jurídica implacable en los tribunales.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check-circle text-amber-500 mr-3"></i> Honestidad en la viabilidad de tu caso.</li>
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check-circle text-amber-500 mr-3"></i> Comunicación constante y fluida.</li>
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check-circle text-amber-500 mr-3"></i> Trato humano y confidencialidad absoluta.</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 bg-slate-200 h-80 rounded-lg shadow-inner flex items-center justify-center">
+                    <span class="text-slate-400 font-semibold">[Imagen: Fotografía del equipo o detalles arquitectónicos legales de Puebla]</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-slate-900 mb-4">Áreas de Práctica</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Soluciones legales especializadas adaptadas a tus necesidades específicas.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md border-t-4 border-amber-500 hover:shadow-xl transition">
+                    <i class="fas fa-balance-scale text-4xl text-slate-800 mb-4"></i>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Derecho Penal</h3>
+                    <p class="text-slate-600">Defensa estratégica ante el Ministerio Público y juzgados. Protegemos tu libertad con rigor y apego a la ley.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md border-t-4 border-amber-500 hover:shadow-xl transition">
+                    <i class="fas fa-home text-4xl text-slate-800 mb-4"></i>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Derecho Civil y Familiar</h3>
+                    <p class="text-slate-600">Resolución de divorcios, pensiones alimenticias, herencias, sucesiones y regularización de propiedades.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md border-t-4 border-amber-500 hover:shadow-xl transition">
+                    <i class="fas fa-briefcase text-4xl text-slate-800 mb-4"></i>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Derecho Mercantil y Laboral</h3>
+                    <p class="text-slate-600">Asesoría a empresas y trabajadores. Recuperación de cartera vencida, pagarés y defensa ante despidos injustificados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex gap-12">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-3xl font-serif font-bold mb-6">Agenda tu consulta</h2>
+                    <p class="text-slate-300 mb-8">No dejes pasar más tiempo. Cuéntanos tu situación y evaluaremos la mejor estrategia legal para ti. Tu tranquilidad es nuestra prioridad.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt w-8 text-amber-500 text-xl"></i>
+                            <span>[Dirección del Despacho], Puebla, Pue.</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone-alt w-8 text-amber-500 text-xl"></i>
+                            <span>+52 222 XXX XXXX</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope w-8 text-amber-500 text-xl"></i>
+                            <span>contacto@saulsalinasabogados.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 bg-white rounded-lg p-8">
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-slate-700 font-semibold mb-2">Nombre completo</label>
+                            <input type="text" class="w-full px-4 py-2 border border-slate-300 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-slate-900" placeholder="Ej. Juan Pérez">
+                        </div>
+                        <div>
+                            <label class="block text-slate-700 font-semibold mb-2">Teléfono / WhatsApp</label>
+                            <input type="tel" class="w-full px-4 py-2 border border-slate-300 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-slate-900" placeholder="Tu número de contacto">
+                        </div>
+                        <div>
+                            <label class="block text-slate-700 font-semibold mb-2">Resumen de tu caso</label>
+                            <textarea rows="4" class="w-full px-4 py-2 border border-slate-300 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-slate-900" placeholder="Describe brevemente tu situación..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-4 rounded-md transition">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 py-8 text-center text-sm">
+        <p>&copy; 2026 Saúl Salinas y Asociados. Todos los derechos reservados. | Puebla, México.</p>
+    </footer>
+
+</body>
+</html>
